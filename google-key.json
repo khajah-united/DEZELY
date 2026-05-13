@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "dzli-app",
+  "private_key_id": "00653166998d8a7ee0f6276ec7a06f08f8704eda",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC/zuEt4RKVIglC\nWnMGGthB9CTiWkFxUSpC2OMRSeWoYeEWvSLaBGFOMj9t6+Vhdvbp6TQZgWPh0WqR\nTKLAU3deW3ezo+ZPnzivB5/NBkwzazssKRXwAH2DmGCD8m9NXumgI+VTqbNfgjdg\nEZFBOlVX+4aaUfdZPE0LDjASUzBYg7/FH6kRF2QqU+tYgmfGLxiT9c7J6WSKect2\nvTLOruObRqkaIm3iKtQVm5omqoJp1aNJ5T1QBxPWKBUDKywRnvrbWtamRFkgXtqh\ncYpFaINm1kMPjIn+71MxNTSx4QMDrT3P21COrwee8hl1B6gnsW8wnVax/UGeAy2J\nSl1qBXqXAgMBAAECggEADS9SaU30cg3x5v7Cs2O7A+Wdd3XO09RJfGjeSvzybX20\n9FQyBhyQ98gadhrmHKoJ1RBzxWEQlaBInA5RjbjvFqxg8RdOKKEAS3/Rq01IhaxU\nV/fHC0VtW1NpJwjOP9pLYve0tuiObP1NgywR+RLidPbUTN1fjGHJxf3GrivLwfnF\n9bzi712vF56pTz0NVXDyi9k8iM7K8IryV5W2hibqU7abfa/hZHz7cGVONgyFkkyN\nrixbZd08l4oDOWdUaQfJS7lUJxhd0UfLSIdn7NlyodbOyOHQYllqudJ21ktUaGfD\n8kwt2LYp2Pu9eP8VNBjnlyO9VrYYj0zEzthP7Y9woQKBgQDtsmYF7RPHXLero3RP\n76oq5saI0EVqX+j1Q+pQfqNG8BSDhOjFWnUKWMPWB+17pA9+oK3ENiP124q53nRz\ngNyIEkVU9vrXZYS84lgDe5DxauKDlo1vT/coQr7o1xg7J2Ex80z6fr7g7Zpxswfh\nSFnf08KlxPfQofoboHA0h4FCBwKBgQDOk+YX9ceUF3DlE2wM5j53F77LHYkreNI/\n68nXsaWjre1gRGXdPlOnc0ScGDf2TaMjxG8hPGazGjt1bhnkeKd+k4THRazmY2tU\nrbqLfY+LbtQsmIAye/OA87xwSy0YV0IU8zjrPG6dDWxteDUugyod/invlDwXoccI\nRWocuzqe8QKBgC3z9WFj6hT6yc929D+X9+//WZaNnT3peOIh1STmtq46L90VTuMI\nj+QGMSYptjHXD9/NNIrgZKddYD560UybNwdfcOPyM6B80eKqZ5WUx/rETTJfYsyI\nSyIPdVUScG7POC0t+k3bPw/BH8CnefiFwkpRaCogIEDHb9DzfX3KTKT1AoGBAIi2\nQJSix84uJTy1OdDfn39Za58okNsAPsSm2xGwM5q7RFltaqyczugG1OUo8gBDKTBG\nk/U+8Aif17HDh8c4QkD2h+0JI3/lU+bagpZGJnV0h15sHotKlMBGjfMTDWkKdmU/\nAfBMMjgl5hgccbWygHEQ/9faFlrdaccDiVIyZn1BAoGBAMD0/GcvwrdJDcSMmkKZ\ncGazsSKJRQScMTHxb5zwyU8pHNek2t7VaIue0AdIZFW2pZ7XjigNbE3Ezoxb726a\ngNRuMdqcGACjB/Bt+RqWGrp7fAgOIJiHM0rSzGi07YOPLYS6Zi6uGJGZ40g+/ivi\nYQ5r+HK0L1pLOjw2RYdDHoNg\n-----END PRIVATE KEY-----\n",
+  "client_email": "recaptcha-verifier@dzli-app.iam.gserviceaccount.com",
+  "client_id": "115989006500237016983",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/recaptcha-verifier%40dzli-app.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
